@@ -1,0 +1,13 @@
+<edges>
+    <!-- Incoming edges -->
+    <edge id="E1" from="N1" to="J1" numLanes="2" speed="13.89"/>
+    <edge id="E2" from="N2" to="J1" numLanes="2" speed="13.89"/>
+    <edge id="E3" from="N3" to="J1" numLanes="2" speed="13.89"/>
+    <edge id="E4" from="N4" to="J1" numLanes="2" speed="13.89"/>
+
+    <!-- Outgoing edges -->
+    <edge id="E1_out" from="J1" to="N1" numLanes="2" speed="13.89"/>
+    <edge id="E2_out" from="J1" to="N2" numLanes="2" speed="13.89"/>
+    <edge id="E3_out" from="J1" to="N3" numLanes="2" speed="13.89"/>
+    <edge id="E4_out" from="J1" to="N4" numLanes="2" speed="13.89"/>
+</edges>

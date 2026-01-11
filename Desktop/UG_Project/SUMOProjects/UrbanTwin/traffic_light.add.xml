@@ -1,0 +1,12 @@
+<additional>
+    <tlLogic id="J1" type="static" programID="1" offset="0">
+        <!-- East-West Green -->
+        <phase duration="40" state="GGGggrrrrrGGGggrrrrr"/>
+        <!-- Yellow -->
+        <phase duration="5"  state="yyyyyrrrrryyyyyrrrrr"/>
+        <!-- North-South Green -->
+        <phase duration="40" state="rrrrrGGGggrrrrrGGGgg"/>
+        <!-- Yellow -->
+        <phase duration="5"  state="rrrrryyyyyrrrrryyyyy"/>
+    </tlLogic>
+</additional>

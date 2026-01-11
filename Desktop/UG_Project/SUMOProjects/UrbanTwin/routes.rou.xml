@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<routes>
+    <!-- Normal Car Type -->
+    <vType id="car" accel="1.2" decel="2.5" sigma="0.5" length="5" minGap="2.5" maxSpeed="13.89" color="1,0,0"/>
+
+    <!-- Ambulance Vehicle Type (special) -->
+    <vType id="ambulance" accel="2.0" decel="4.5" sigma="0.3" length="6" minGap="1.0" maxSpeed="25.00" color="0,1,0"/>
+
+    <!-- ROUTES -->
+    <route id="r1_straight" edges="E1 E4_out"/>
+    <route id="r1_left" edges="E1 E2_out"/>
+    <route id="r1_right" edges="E1 E3_out"/>
+
+    <route id="r2_straight" edges="E2 E3_out"/>
+    <route id="r2_left" edges="E2 E1_out"/>
+    <route id="r2_right" edges="E2 E4_out"/>
+
+    <route id="r3_straight" edges="E3 E1_out"/>
+    <route id="r3_left" edges="E3 E4_out"/>
+    <route id="r3_right" edges="E3 E2_out"/>
+
+    <route id="r4_straight" edges="E4 E2_out"/>
+    <route id="r4_left" edges="E4 E3_out"/>
+    <route id="r4_right" edges="E4 E1_out"/>
+
+    <!-- NORMAL TRAFFIC FLOWS -->
+    <flow id="f1" type="car" route="r1_straight" begin="0" end="600" probability="0.3"/>
+    <flow id="f2" type="car" route="r1_left" begin="0" end="600" probability="0.3"/>
+    <flow id="f3" type="car" route="r1_right" begin="0" end="600" probability="0.4"/>
+
+    <flow id="f4" type="car" route="r2_straight" begin="0" end="600" probability="0.3"/>
+    <flow id="f5" type="car" route="r2_left" begin="0" end="600" probability="0.3"/>
+    <flow id="f6" type="car" route="r2_right" begin="0" end="600" probability="0.4"/>
+
+    <flow id="f7" type="car" route="r3_straight" begin="0" end="600" probability="0.3"/>
+    <flow id="f8" type="car" route="r3_left" begin="0" end="600" probability="0.3"/>
+    <flow id="f9" type="car" route="r3_right" begin="0" end="600" probability="0.4"/>
+
+    <flow id="f10" type="car" route="r4_straight" begin="0" end="600" probability="0.3"/>
+    <flow id="f11" type="car" route="r4_left" begin="0" end="600" probability="0.3"/>
+    <flow id="f12" type="car" route="r4_right" begin="0" end="600" probability="0.4"/>
+
+    <!-- 🚑 SPECIAL AMBULANCE (Spawns 1 time at step 100) -->
+    <vehicle id="ambulance1" type="ambulance" route="r1_straight" depart="100" departSpeed="max"/>
+</routes>
